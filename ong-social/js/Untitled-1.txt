@@ -1,0 +1,18 @@
+// js/templates.js - Templates reutilizáveis
+const Templates = {
+  projectCard: (projeto) => `
+    <article class="col-4 card">
+      <img src="${projeto.img}" alt="${projeto.titulo}">
+      <div class="card-body">
+        <h3>${projeto.titulo}</h3>
+        <p>${projeto.desc}</p>
+        <span class="badge">${projeto.status}</span>
+        <a href="#cadastro" class="btn">Participar</a>
+      </div>
+    </article>
+  `,
+
+  alert: (tipo, msg) => `
+    <div class="alert alert-${tipo}">${msg}</div>
+  `
+};

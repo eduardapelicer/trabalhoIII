@@ -1,0 +1,17 @@
+<main class="grid">
+  <section class="col-12">
+    <h1>Nossos Projetos</h1>
+  </section>
+  <div id="projetos-lista" class="grid"></div>
+</main>
+
+<script>
+function initProjects() {
+  const projetos = [
+    { titulo: "Horta Comunitária", desc: "Alimentos para +120 famílias", status: "Ativo", img: "assets/doacao.webp" },
+    { titulo: "Reflorestamento", desc: "15.000 árvores plantadas", status: "Concluído", img: "assets/voluntarios.webp" }
+  ];
+  const lista = document.getElementById('projetos-lista');
+  lista.innerHTML = projetos.map(Templates.projectCard).join('');
+}
+</script>
